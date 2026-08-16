@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FrmAjoutFormation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmajoutoffre_recrutement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCalendrier.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCommunication.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmConges.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmDashboard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmEmployes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmFormation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmModifCandidat.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmNouveauCandidat.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmnouv_fiche_paie.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmPaie.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Frmpointage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmRecrutement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_ajout_emp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_modif_emp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frm_supp_emp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="nouvel_eve.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
